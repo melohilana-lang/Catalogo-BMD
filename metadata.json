@@ -1,0 +1,6 @@
+{
+  "name": "Catálogo Virtual & Pedidos VHSYS",
+  "description": "Aplicativo PWA de catálogo virtual B2B e recebimento de pedidos comerciais integrado à API oficial v2 do ERP VHSYS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
